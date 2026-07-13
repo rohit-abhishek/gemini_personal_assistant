@@ -13,3 +13,6 @@ wheels/
 # database files 
 *.db
 
+# some files 
+test.py 
+Untitled*.ipynb
